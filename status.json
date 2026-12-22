@@ -1,0 +1,71 @@
+{
+  "atualizado_em": "2026-12-22T01:30:00-03:00",
+  "videos": [
+    {
+      "id": "teste_01",
+      "titulo": "Por que seu dinheiro SOME todo mês? 3 hábitos que mudam isso",
+      "data": "2026-12-21",
+      "estado": "publicado"
+    },
+    {
+      "id": "2026-12-22_anote_seus_gastos",
+      "titulo": "Você sabe para onde vai o seu dinheiro?",
+      "data": "2026-12-22",
+      "estado": "subindo"
+    },
+    {
+      "id": "2026-12-22_divida_mais_cara",
+      "titulo": "Com várias dívidas, por qual começar?",
+      "data": "2026-12-22",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-22_conta_separada_fixas",
+      "titulo": "Seu salário some rápido? Separe as contas fixas",
+      "data": "2026-12-22",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-23_reserva_de_emergencia",
+      "titulo": "Se o carro quebrar amanhã, de onde sai o dinheiro?",
+      "data": "2026-12-23",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-24_cartao_rotativo",
+      "titulo": "Pagar só o mínimo do cartão é a saída mais cara",
+      "data": "2026-12-24",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-25_gastos_fim_de_ano",
+      "titulo": "Dezembro chega e o orçamento vira festa. Planeje antes.",
+      "data": "2026-12-25",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-26_assinaturas_esquecidas",
+      "titulo": "Quanto você paga por mês em serviços que nem usa?",
+      "data": "2026-12-26",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-27_juros_compostos",
+      "titulo": "Por que o tempo faz tanta diferença no dinheiro?",
+      "data": "2026-12-27",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-28_orcamento_50_30_20",
+      "titulo": "Você conhece a regra 50-30-20?",
+      "data": "2026-12-28",
+      "estado": "pronto"
+    },
+    {
+      "id": "2026-12-29_metas_2027",
+      "titulo": "Três metas financeiras para começar 2027",
+      "data": "2026-12-29",
+      "estado": "pronto"
+    }
+  ]
+}
