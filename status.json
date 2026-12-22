@@ -67,5 +67,163 @@
       "data": "2026-12-29",
       "estado": "pronto"
     }
+  ],
+  "agenda": [
+    {
+      "at": "2026-12-22T16:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-22T19:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Short de teste",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-22T22:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T02:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Short",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T04:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T09:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Short",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T10:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T12:15:00-03:00",
+      "rede": "YouTube",
+      "titulo": "O carro quebrou. De onde sai o dinheiro?",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-23T12:25:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Vídeo longo: reserva de emergência",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-23T16:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Short",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T16:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T22:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-23T23:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Short",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-24T04:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-24T06:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Reserva de emergência não é para tudo",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-24T10:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-24T13:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Investir antes de ter reserva? Cuidado",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-24T16:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-24T20:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Onde deixar a reserva de emergência?",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-24T22:30:00-03:00",
+      "rede": "Instagram e Facebook",
+      "titulo": "Reel",
+      "quem": "site"
+    },
+    {
+      "at": "2026-12-25T03:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Quanto guardar na reserva de emergência?",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-25T10:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Guarde dinheiro sem depender de força de vontade",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-25T17:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "4 erros que esvaziam sua reserva sem você ver",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-26T00:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Pode usar a reserva? Faça 2 perguntas",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-26T07:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Monte sua reserva em 12 meses",
+      "quem": "claude"
+    },
+    {
+      "at": "2026-12-26T14:03:00-03:00",
+      "rede": "YouTube",
+      "titulo": "Reserva de emergência em 5 passos",
+      "quem": "claude"
+    }
   ]
 }
